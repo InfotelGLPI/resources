@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GLPI Project - resources plugin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 11:47+0000\n"
+"POT-Creation-Date: 2027-01-02 14:22+0000\n"
 "PO-Revision-Date: 2019-09-19 06:49+0000\n"
 "Last-Translator: Kevin HAINRY <kevin.hainry@infotel.com>\n"
 "Language-Team: English (United Kingdom) (http://www.transifex.com/"
@@ -159,11 +159,11 @@ msgstr ""
 msgid "Active Directory synchronization"
 msgstr ""
 
-#: ⁨standard input⁩:58 ⁨standard input⁩:78 ⁨standard input⁩:46 ⁨standard input⁩:116
-#: ⁨standard input⁩:57 ⁨standard input⁩:63 ⁨standard input⁩:47 ⁨standard input⁩:91
-#: ⁨standard input⁩:75 ⁨standard input⁩:82 ⁨standard input⁩:54 ⁨standard input⁩:69
-#: ⁨standard input⁩:68 ⁨standard input⁩:39 ⁨standard input⁩:71 ⁨standard input⁩:105
-#: ⁨standard input⁩:48
+#: ⁨standard input⁩:58 ⁨standard input⁩:75 ⁨standard input⁩:82 ⁨standard input⁩:47
+#: ⁨standard input⁩:54 ⁨standard input⁩:57 ⁨standard input⁩:69 ⁨standard input⁩:91
+#: ⁨standard input⁩:48 ⁨standard input⁩:68 ⁨standard input⁩:116 ⁨standard input⁩:63
+#: ⁨standard input⁩:78 ⁨standard input⁩:39 ⁨standard input⁩:71 ⁨standard input⁩:105
+#: ⁨standard input⁩:46
 msgctxt "button"
 msgid "Add"
 msgstr ""
@@ -261,7 +261,7 @@ msgstr "Additional informations"
 msgid "Address"
 msgstr ""
 
-#: hook.php:1523 src/Client.php:49
+#: src/Client.php:49 hook.php:1523
 msgid "Affected client"
 msgid_plural "Affected clients"
 msgstr[0] "Affected client"
@@ -305,25 +305,24 @@ msgstr ""
 msgid "Arrival / Departure workflow"
 msgstr ""
 
-#: src/Directory.php:232 src/Dashboard.php:137 src/Resource.php:477
-#: src/Resource.php:994 src/Checklist.php:1331
-#: src/RuleContracttypeHidden.php:280 src/RuleContracttypeReadonly.php:321
-#: src/NotificationTargetResource.php:469
+#: src/Config.php:117 src/Config.php:496 src/Directory.php:232
+#: src/Resource.php:477 src/Resource.php:994
+#: src/RuleContracttypeReadonly.php:321 src/NotificationTargetResource.php:469
 #: src/NotificationTargetResource.php:584
 #: src/NotificationTargetResource.php:774
 #: src/NotificationTargetResource.php:849
 #: src/NotificationTargetResource.php:1022
 #: src/NotificationTargetResource.php:1659
-#: src/NotificationTargetResource.php:1690 src/Resource_Item.php:877
-#: src/Resource_Item.php:1162 src/Resource_Item.php:1172
-#: src/ResourcePDF.php:109 src/Recap.php:227 src/Config.php:117
-#: src/Config.php:496 src/RuleContracttype.php:277
-#: report/resourceemploymentwithlapseprofession/resourceemploymentwithlapseprofession.php:305
+#: src/NotificationTargetResource.php:1690 src/Checklist.php:1331
+#: src/Recap.php:227 src/Dashboard.php:137 src/RuleContracttypeHidden.php:280
+#: src/ResourcePDF.php:109 src/Resource_Item.php:877 src/Resource_Item.php:1162
+#: src/Resource_Item.php:1172 src/RuleContracttype.php:277
 #: report/resourcewithoutuser/resourcewithoutuser.php:85
 #: report/resourceleavingwithactiveemployment/resourceleavingwithactiveemployment.php:91
-#: report/resourceemploymentwithlapserank/resourceemploymentwithlapserank.php:299
 #: report/resourcewithoutemployment/resourcewithoutemployment.php:91
-#: ⁨standard input⁩:264 ⁨standard input⁩:57 ⁨standard input⁩:637
+#: report/resourceemploymentwithlapseprofession/resourceemploymentwithlapseprofession.php:305
+#: report/resourceemploymentwithlapserank/resourceemploymentwithlapserank.php:299
+#: ⁨standard input⁩:637 ⁨standard input⁩:57 ⁨standard input⁩:264
 msgid "Arrival date"
 msgstr "Arrival date"
 
@@ -402,7 +401,7 @@ msgstr "At creation, update, removal of a resource"
 msgid "At creation, update, removal of a task"
 msgstr "At creation, update, removal of a task"
 
-#: src/ResourceResting.php:259 src/NotificationTargetResource.php:1266
+#: src/NotificationTargetResource.php:1266 src/ResourceResting.php:259
 #: ⁨standard input⁩:70
 msgid "At home"
 msgstr "At home"
@@ -431,7 +430,7 @@ msgstr ""
 msgid "Available contract type"
 msgstr ""
 
-#: src/Menu.php:280 src/ResourceBadge.php:80 src/ResourceBadge.php:230
+#: src/ResourceBadge.php:80 src/ResourceBadge.php:230 src/Menu.php:280
 msgid "Badge management"
 msgid_plural "Badges management"
 msgstr[0] "Badge management"
@@ -447,7 +446,7 @@ msgstr "Badge restitution"
 msgid "Be careful, new resources will be created in the entity"
 msgstr "Be careful, new resources will be created in the entity"
 
-#: ⁨standard input⁩:58 ⁨standard input⁩:60 ⁨standard input⁩:71 ⁨standard input⁩:75
+#: ⁨standard input⁩:60 ⁨standard input⁩:58 ⁨standard input⁩:71 ⁨standard input⁩:75
 msgid "Begin date"
 msgstr ""
 
@@ -469,7 +468,7 @@ msgstr[1] "Budget costs"
 msgid "Budget management"
 msgstr "Budget management"
 
-#: src/BudgetType.php:51 src/Budget.php:172 ⁨standard input⁩:38
+#: src/Budget.php:172 src/BudgetType.php:51 ⁨standard input⁩:38
 msgid "Budget type"
 msgid_plural "Budget types"
 msgstr[0] "Budget type"
@@ -511,13 +510,13 @@ msgstr ""
 msgid "Can view notification tab"
 msgstr ""
 
-#: ⁨standard input⁩:42 ⁨standard input⁩:49
+#: ⁨standard input⁩:49 ⁨standard input⁩:42
 msgctxt "button"
 msgid "Cancel"
 msgstr ""
 
-#: ⁨standard input⁩:58 ⁨standard input⁩:77 ⁨standard input⁩:92 ⁨standard input⁩:118
-#: ⁨standard input⁩:121 ⁨standard input⁩:130
+#: ⁨standard input⁩:92 ⁨standard input⁩:77 ⁨standard input⁩:130 ⁨standard input⁩:121
+#: ⁨standard input⁩:58 ⁨standard input⁩:118
 msgctxt "button"
 msgid "Cancel the request"
 msgstr ""
@@ -526,9 +525,9 @@ msgstr ""
 msgid "Cannot add a choice that contains children"
 msgstr "Cannot add a choice that contains children"
 
-#: src/Task.php:452 src/NotificationTargetResource.php:410
+#: src/NotificationTargetResource.php:410
 #: src/NotificationTargetResource.php:1600
-#: src/NotificationTargetResource.php:1708 ⁨standard input⁩:60
+#: src/NotificationTargetResource.php:1708 src/Task.php:452 ⁨standard input⁩:60
 msgid "Carried out task"
 msgstr "Carried out task"
 
@@ -653,7 +652,7 @@ msgstr "Change the sales manager"
 msgid "Change the type of contract for"
 msgstr "Change the type of contract for"
 
-#: ⁨standard input⁩:37 ⁨standard input⁩:38 ⁨standard input⁩:102
+#: ⁨standard input⁩:102 ⁨standard input⁩:37 ⁨standard input⁩:38
 msgid "Check all"
 msgstr ""
 
@@ -665,7 +664,7 @@ msgstr "Check list done"
 msgid "Checked"
 msgstr "Checked"
 
-#: src/Checklist.php:102 src/Menu.php:474 src/Profile.php:203
+#: src/Profile.php:203 src/Checklist.php:102 src/Menu.php:474
 msgid "Checklist"
 msgid_plural "Checklists"
 msgstr[0] "Checklist"
@@ -675,7 +674,7 @@ msgstr[1] "Checklists"
 msgid "Checklist action"
 msgstr "Checklist action"
 
-#: src/Checklist.php:1337 src/NotificationTargetResource.php:574
+#: src/NotificationTargetResource.php:574 src/Checklist.php:1337
 msgid "Checklist needs to verificated"
 msgstr "Checklist needs to verificated"
 
@@ -713,13 +712,13 @@ msgstr "Client Sensitized to security"
 msgid "Close"
 msgstr ""
 
-#: src/ContractNature.php:71 src/ContractNature.php:158
-#: src/ProfessionLine.php:65 src/ProfessionLine.php:117 src/BudgetType.php:78
-#: src/BudgetType.php:130 src/Profession.php:66 src/Profession.php:185
-#: src/BudgetVolume.php:78 src/BudgetVolume.php:130 src/Rank.php:87
-#: src/Rank.php:135 src/ResourceSituation.php:67 src/ResourceSituation.php:131
-#: src/ProfessionCategory.php:67 src/ProfessionCategory.php:119
-#: src/ContractType.php:69 src/ContractType.php:149
+#: src/BudgetVolume.php:78 src/BudgetVolume.php:130
+#: src/ResourceSituation.php:67 src/ResourceSituation.php:131
+#: src/ProfessionLine.php:65 src/ProfessionLine.php:117 src/ContractType.php:69
+#: src/ContractType.php:149 src/Profession.php:66 src/Profession.php:185
+#: src/Rank.php:87 src/Rank.php:135 src/ProfessionCategory.php:67
+#: src/ProfessionCategory.php:119 src/ContractNature.php:71
+#: src/ContractNature.php:158 src/BudgetType.php:78 src/BudgetType.php:130
 #: report/professionwithoutvolume/professionwithoutvolume.php:431
 #: report/professionwithoutvolume/professionwithoutvolume.php:436
 #: report/professionwithoutcost/professionwithoutcost.php:415
@@ -741,8 +740,8 @@ msgid_plural "Comments"
 msgstr[0] ""
 msgstr[1] ""
 
-#: ⁨standard input⁩:72 ⁨standard input⁩:41 ⁨standard input⁩:34 ⁨standard input⁩:75
-#: ⁨standard input⁩:88 ⁨standard input⁩:62
+#: ⁨standard input⁩:41 ⁨standard input⁩:62 ⁨standard input⁩:72 ⁨standard input⁩:34
+#: ⁨standard input⁩:88 ⁨standard input⁩:75
 msgid "Comments"
 msgstr ""
 
@@ -750,8 +749,8 @@ msgstr ""
 msgid "Company"
 msgstr ""
 
-#: src/LeavingInformation.php:497 src/LeavingInformation.php:668
-#: src/RuleContracttypeHidden.php:418 src/RuleContracttypeReadonly.php:456
+#: src/RuleContracttypeReadonly.php:456 src/LeavingInformation.php:497
+#: src/LeavingInformation.php:668 src/RuleContracttypeHidden.php:418
 #: src/RuleContracttype.php:380 ⁨standard input⁩:211
 msgid "Company name"
 msgstr ""
@@ -912,8 +911,8 @@ msgstr "Data from file"
 msgid "Date"
 msgstr "Date"
 
-#: src/Resource.php:1352 src/RuleContracttypeHidden.php:362
-#: src/RuleContracttypeReadonly.php:404 src/RuleContracttype.php:324
+#: src/Resource.php:1352 src/RuleContracttypeReadonly.php:404
+#: src/RuleContracttypeHidden.php:362 src/RuleContracttype.php:324
 #: ⁨standard input⁩:57
 msgid "Date agreement candidate"
 msgstr ""
@@ -955,7 +954,7 @@ msgstr "Declaration of resource transfer OK"
 msgid "Declare a change"
 msgstr "Declare a change"
 
-#: src/Resource.php:3784 src/Menu.php:184 ⁨standard input⁩:307 ⁨standard input⁩:61
+#: src/Resource.php:3784 src/Menu.php:184 ⁨standard input⁩:61 ⁨standard input⁩:307
 msgid "Declare a departure"
 msgstr "Declare a departure"
 
@@ -987,14 +986,14 @@ msgstr "Declare an arrival"
 msgid "Declare an employment"
 msgstr "Declare an employment"
 
-#: hook.php:1512 src/Resource.php:1057 src/RuleContracttypeReadonly.php:293
+#: src/Resource.php:1057 src/RuleContracttypeReadonly.php:293
 #: src/NotificationTargetResource.php:480
 #: src/NotificationTargetResource.php:592
 #: src/NotificationTargetResource.php:789
 #: src/NotificationTargetResource.php:853
 #: src/NotificationTargetResource.php:1098
 #: src/NotificationTargetResource.php:1671
-#: src/NotificationTargetResource.php:1697 ⁨standard input⁩:303
+#: src/NotificationTargetResource.php:1697 hook.php:1512 ⁨standard input⁩:303
 msgid "Declared as leaving"
 msgstr "Declared as leaving"
 
@@ -1032,9 +1031,9 @@ msgstr[1] ""
 msgid "Delete file"
 msgstr ""
 
-#: ⁨standard input⁩:380 ⁨standard input⁩:47 ⁨standard input⁩:83 ⁨standard input⁩:74
-#: ⁨standard input⁩:71 ⁨standard input⁩:72 ⁨standard input⁩:93 ⁨standard input⁩:52
-#: ⁨standard input⁩:53 ⁨standard input⁩:73
+#: ⁨standard input⁩:47 ⁨standard input⁩:93 ⁨standard input⁩:52 ⁨standard input⁩:53
+#: ⁨standard input⁩:71 ⁨standard input⁩:72 ⁨standard input⁩:73 ⁨standard input⁩:83
+#: ⁨standard input⁩:380 ⁨standard input⁩:74
 msgctxt "button"
 msgid "Delete permanently"
 msgstr ""
@@ -1047,38 +1046,37 @@ msgstr ""
 msgid "Deletion category"
 msgstr ""
 
-#: src/Adconfig.php:291 src/LinkAd.php:704 src/Resource.php:476
-#: src/Department.php:52 ⁨standard input⁩:161 ⁨standard input⁩:53
+#: src/Resource.php:476 src/LinkAd.php:704 src/Department.php:52
+#: src/Adconfig.php:291 ⁨standard input⁩:53 ⁨standard input⁩:161
 msgid "Department"
 msgid_plural "Departments"
 msgstr[0] "Department"
 msgstr[1] "Departments"
 
-#: src/Adconfig.php:297 src/Directory.php:240 src/Dashboard.php:190
-#: src/LinkAd.php:706 src/Resource_Change.php:595 src/Resource.php:478
-#: src/Resource.php:1001 src/Checklist.php:1330
-#: src/RuleContracttypeHidden.php:284 src/RuleContracttypeReadonly.php:325
-#: src/NotificationTargetResource.php:470
+#: src/Config.php:118 src/Resource_Change.php:595 src/Directory.php:240
+#: src/Resource.php:478 src/Resource.php:1001
+#: src/RuleContracttypeReadonly.php:325 src/NotificationTargetResource.php:470
 #: src/NotificationTargetResource.php:585
 #: src/NotificationTargetResource.php:777
 #: src/NotificationTargetResource.php:850
 #: src/NotificationTargetResource.php:1025
 #: src/NotificationTargetResource.php:1660
-#: src/NotificationTargetResource.php:1691 src/Resource_Item.php:878
-#: src/Resource_Item.php:1163 src/Resource_Item.php:1173
-#: src/ResourcePDF.php:110 src/Recap.php:235 src/Config.php:118
-#: src/RuleContracttype.php:281
-#: report/resourceemploymentwithlapseprofession/resourceemploymentwithlapseprofession.php:306
-#: report/resourcewithoutuser/resourcewithoutuser.php:90
+#: src/NotificationTargetResource.php:1691 src/Checklist.php:1330
+#: src/LinkAd.php:706 src/Recap.php:235 src/Dashboard.php:190
+#: src/Adconfig.php:297 src/RuleContracttypeHidden.php:284
+#: src/ResourcePDF.php:110 src/Resource_Item.php:878 src/Resource_Item.php:1163
+#: src/Resource_Item.php:1173 src/RuleContracttype.php:281
 #: report/checkmissingN1group/checkmissingN1group.php:229
+#: report/resourcewithoutuser/resourcewithoutuser.php:90
 #: report/resourceleavingwithactiveemployment/resourceleavingwithactiveemployment.php:96
 #: report/checkgroup/checkgroup.php:301
-#: report/resourceemploymentwithlapserank/resourceemploymentwithlapserank.php:300
-#: report/resourcewithoutemployment/resourcewithoutemployment.php:96
 #: report/checkhabilitation/checkhabilitation.php:240
-#: report/checkmissingN0group/checkmissingN0group.php:229 ⁨standard input⁩:324
-#: ⁨standard input⁩:329 ⁨standard input⁩:37 ⁨standard input⁩:651 ⁨standard input⁩:42
-#: ⁨standard input⁩:51
+#: report/checkmissingN0group/checkmissingN0group.php:229
+#: report/resourcewithoutemployment/resourcewithoutemployment.php:96
+#: report/resourceemploymentwithlapseprofession/resourceemploymentwithlapseprofession.php:306
+#: report/resourceemploymentwithlapserank/resourceemploymentwithlapserank.php:300
+#: ⁨standard input⁩:651 ⁨standard input⁩:37 ⁨standard input⁩:51 ⁨standard input⁩:324
+#: ⁨standard input⁩:329 ⁨standard input⁩:42
 msgid "Departure date"
 msgstr "Departure date"
 
@@ -1090,8 +1088,8 @@ msgstr ""
 msgid "Descending"
 msgstr ""
 
-#: src/Config.php:119 ⁨standard input⁩:348 ⁨standard input⁩:42 ⁨standard input⁩:45
-#: ⁨standard input⁩:35 ⁨standard input⁩:40 ⁨standard input⁩:708
+#: src/Config.php:119 ⁨standard input⁩:42 ⁨standard input⁩:708 ⁨standard input⁩:40
+#: ⁨standard input⁩:45 ⁨standard input⁩:35 ⁨standard input⁩:348
 msgid "Description"
 msgstr ""
 
@@ -1113,13 +1111,13 @@ msgstr ""
 msgid "Destructive queries"
 msgstr ""
 
-#: src/ResourceResting.php:333 src/NotificationTargetResource.php:1253
-#: src/NotificationTargetResource.php:1668
+#: src/NotificationTargetResource.php:1253
+#: src/NotificationTargetResource.php:1668 src/ResourceResting.php:333
 msgid "Detail of non contract period"
 msgstr "Detail of non contract period"
 
-#: src/ResourceHoliday.php:329 src/NotificationTargetResource.php:1295
-#: src/NotificationTargetResource.php:1678
+#: src/NotificationTargetResource.php:1295
+#: src/NotificationTargetResource.php:1678 src/ResourceHoliday.php:329
 msgid "Detail of the forced holiday"
 msgstr "Detail of the forced holiday"
 
@@ -1195,14 +1193,14 @@ msgstr ""
 msgid "Edit a column"
 msgstr "Edit a column"
 
-#: src/Task.php:434 src/NotificationTargetResource.php:409
+#: src/NotificationTargetResource.php:409
 #: src/NotificationTargetResource.php:1599
-#: src/NotificationTargetResource.php:1707 ⁨standard input⁩:65
+#: src/NotificationTargetResource.php:1707 src/Task.php:434 ⁨standard input⁩:65
 msgid "Effective duration"
 msgstr "Effective duration"
 
-#: src/LeavingInformation.php:473 src/RuleContracttypeHidden.php:406
-#: src/RuleContracttypeReadonly.php:444 src/RuleContracttype.php:368
+#: src/RuleContracttypeReadonly.php:444 src/LeavingInformation.php:473
+#: src/RuleContracttypeHidden.php:406 src/RuleContracttype.php:368
 #: ⁨standard input⁩:158
 msgid "Effective leaving date"
 msgstr ""
@@ -1217,22 +1215,22 @@ msgid_plural "Emails"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Employee.php:68 src/Profile.php:209
+#: src/Profile.php:209 src/Employee.php:68
 msgid "Employee"
 msgid_plural "Employees"
 msgstr[0] "Employee"
 msgstr[1] "Employees"
 
-#: hook.php:1519 src/Employment.php:250 src/Employer.php:53
-#: src/Department.php:72 src/Department.php:105
+#: src/Department.php:72 src/Department.php:105 src/Employer.php:53
+#: src/Employment.php:250
 #: report/resourceleavingwithactiveemployment/resourceleavingwithactiveemployment.php:117
-#: ⁨standard input⁩:220 ⁨standard input⁩:38
+#: hook.php:1519 ⁨standard input⁩:220 ⁨standard input⁩:38
 msgid "Employer"
 msgid_plural "Employers"
 msgstr[0] "Employer"
 msgstr[1] "Employers"
 
-#: src/Employment.php:69 src/Profile.php:249
+#: src/Profile.php:249 src/Employment.php:69
 #: report/resourceleavingwithactiveemployment/resourceleavingwithactiveemployment.php:101
 #: report/resourceleavingwithactiveemployment/resourceleavingwithactiveemployment.php:107
 msgid "Employment"
@@ -1270,12 +1268,12 @@ msgstr "Employment volume (€)"
 msgid "Employments / budgets management"
 msgstr "Employments / budgets management"
 
-#: ⁨standard input⁩:326 ⁨standard input⁩:655
+#: ⁨standard input⁩:655 ⁨standard input⁩:326
 msgid "Empty for non defined"
 msgstr "Empty for non defined"
 
-#: ⁨standard input⁩:60 ⁨standard input⁩:62 ⁨standard input⁩:42 ⁨standard input⁩:73
-#: ⁨standard input⁩:77 ⁨standard input⁩:33
+#: ⁨standard input⁩:33 ⁨standard input⁩:62 ⁨standard input⁩:42 ⁨standard input⁩:60
+#: ⁨standard input⁩:73 ⁨standard input⁩:77
 msgid "End date"
 msgstr ""
 
@@ -1283,7 +1281,7 @@ msgstr ""
 msgid "End date was not completed. Please try again."
 msgstr "End date was not completed. Please try again."
 
-#: src/Wizard.php:523 src/ContractType.php:81 src/ContractType.php:156
+#: src/ContractType.php:81 src/ContractType.php:156 src/Wizard.php:523
 msgid "Enter employer information about the resource"
 msgstr "Enter employer information about the resource"
 
@@ -1303,7 +1301,7 @@ msgstr "Enter habilitation information "
 msgid "Enter habilitations about the resource"
 msgstr "Enter habilitations about the resource"
 
-#: src/Wizard.php:653 src/ContractType.php:87 src/ContractType.php:163
+#: src/ContractType.php:87 src/ContractType.php:163 src/Wizard.php:653
 msgid "Enter the computing needs of the resource"
 msgstr "Enter the computing needs of the resource"
 
@@ -1360,7 +1358,7 @@ msgstr "Find in file with %s identifier"
 msgid "First Form"
 msgstr ""
 
-#: ⁨standard input⁩:56 ⁨standard input⁩:132
+#: ⁨standard input⁩:132 ⁨standard input⁩:56
 msgid "First name"
 msgstr ""
 
@@ -1374,7 +1372,7 @@ msgid ""
 "date (DDMMYYYY)"
 msgstr ""
 
-#: src/LinkAd.php:693 src/Resource_Change.php:587 src/Resource.php:470
+#: src/Resource_Change.php:587 src/Resource.php:470 src/LinkAd.php:693
 #: ⁨standard input⁩:65
 msgid "Firstname"
 msgstr "Firstname"
@@ -1387,9 +1385,9 @@ msgstr "Fixed term contract"
 msgid "Forced holiday declaration of a resource performed"
 msgstr "Forced holiday declaration of a resource performed"
 
-#: src/Menu.php:258 src/ResourceHoliday.php:292
 #: src/NotificationTargetResource.php:1293
-#: src/NotificationTargetResource.php:1677
+#: src/NotificationTargetResource.php:1677 src/Menu.php:258
+#: src/ResourceHoliday.php:292
 msgid "Forced holiday management"
 msgstr "Forced holiday management"
 
@@ -1415,7 +1413,7 @@ msgid_plural "Functions"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Choice.php:462 src/Config.php:132
+#: src/Config.php:132 src/Choice.php:462
 msgid "Furnitures needs"
 msgstr ""
 
@@ -1423,9 +1421,9 @@ msgstr ""
 msgid "GISF - Supplier security incident management"
 msgstr "GISF - Supplier security incident management"
 
-#: src/Resource.php:1447 src/RuleContracttypeHidden.php:251
-#: src/RuleContracttypeReadonly.php:273 src/Config.php:105 src/Config.php:140
-#: ⁨standard input⁩:41 ⁨standard input⁩:82 ⁨standard input⁩:93
+#: src/Config.php:105 src/Config.php:140 src/Resource.php:1447
+#: src/RuleContracttypeReadonly.php:273 src/RuleContracttypeHidden.php:251
+#: ⁨standard input⁩:82 ⁨standard input⁩:93 ⁨standard input⁩:41
 msgid "Gender"
 msgstr ""
 
@@ -1475,7 +1473,7 @@ msgstr ""
 msgid "Hide/Show elements"
 msgstr ""
 
-#: src/ResourceHoliday.php:61 src/Profile.php:237
+#: src/Profile.php:237 src/ResourceHoliday.php:61
 msgid "Holiday"
 msgid_plural "Holidays"
 msgstr[0] "Holiday"
@@ -1487,8 +1485,8 @@ msgid_plural "Human Resources"
 msgstr[0] "Human Resource"
 msgstr[1] "Human Resources"
 
-#: src/Employment.php:204 src/Employment.php:264 src/Resource.php:162
-#: src/TaskPlanning.php:71 src/Menu.php:376 src/Profile.php:185
+#: src/Profile.php:185 src/Resource.php:162 src/Menu.php:376
+#: src/TaskPlanning.php:71 src/Employment.php:204 src/Employment.php:264
 #: ⁨standard input⁩:84
 msgid "Human resource"
 msgid_plural "Human resources"
@@ -1570,14 +1568,14 @@ msgstr "Imported values"
 msgid "In element"
 msgstr ""
 
-#: hook.php:1541 src/Resource.php:1065 src/NotificationTargetResource.php:110
+#: src/Resource.php:1065 src/NotificationTargetResource.php:110
 #: src/NotificationTargetResource.php:479
 #: src/NotificationTargetResource.php:591
 #: src/NotificationTargetResource.php:798
 #: src/NotificationTargetResource.php:855
 #: src/NotificationTargetResource.php:1082
 #: src/NotificationTargetResource.php:1670
-#: src/NotificationTargetResource.php:1696
+#: src/NotificationTargetResource.php:1696 hook.php:1541
 msgid "Informant of leaving"
 msgstr "Informant of leaving"
 
@@ -1604,13 +1602,13 @@ msgstr "Informations of the created user"
 msgid "Integer"
 msgstr "Integer"
 
-#: src/LeavingInformation.php:449 src/LeavingInformation.php:608
-#: src/RuleContracttypeHidden.php:382 src/RuleContracttypeReadonly.php:424
+#: src/RuleContracttypeReadonly.php:424 src/LeavingInformation.php:449
+#: src/LeavingInformation.php:608 src/RuleContracttypeHidden.php:382
 #: src/RuleContracttype.php:344 ⁨standard input⁩:65
 msgid "Interview date"
 msgstr ""
 
-#: ⁨standard input⁩:29 ⁨standard input⁩:61
+#: ⁨standard input⁩:61 ⁨standard input⁩:29
 msgid "Inventory"
 msgstr "Inventory"
 
@@ -1668,8 +1666,8 @@ msgstr[1] "Leaving reasons"
 msgid "Leaving resource"
 msgstr ""
 
-#: src/Dashboard.php:75 src/Dashboard.php:202 src/Checklist.php:1341
-#: src/NotificationTargetResource.php:570
+#: src/NotificationTargetResource.php:570 src/Checklist.php:1341
+#: src/Dashboard.php:75 src/Dashboard.php:202
 msgid "Leaving resource - checklist needs to verificated"
 msgstr "Leaving resource - checklist needs to verificated"
 
@@ -1747,8 +1745,8 @@ msgstr "List of badges"
 msgid "List of forced holidays"
 msgstr "List of forced holidays"
 
-#: src/Menu.php:430 src/ResourceResting.php:310 ⁨standard input⁩:44
-#: ⁨standard input⁩:42
+#: src/ResourceResting.php:310 src/Menu.php:430 ⁨standard input⁩:42
+#: ⁨standard input⁩:44
 msgid "List of non contract periods"
 msgstr "List of non contract periods"
 
@@ -1818,9 +1816,9 @@ msgstr ""
 msgid "Mark as unfinished"
 msgstr ""
 
-#: src/Resource.php:1301 src/RuleContracttypeHidden.php:296
-#: src/RuleContracttypeReadonly.php:337 src/Config.php:128 src/Config.php:143
-#: src/RuleContracttype.php:289 ⁨standard input⁩:64 ⁨standard input⁩:157
+#: src/Config.php:128 src/Config.php:143 src/Resource.php:1301
+#: src/RuleContracttypeReadonly.php:337 src/RuleContracttypeHidden.php:296
+#: src/RuleContracttype.php:289 ⁨standard input⁩:157 ⁨standard input⁩:64
 msgid "Matricule"
 msgstr ""
 
@@ -1840,13 +1838,13 @@ msgstr ""
 msgid "Missing table"
 msgstr ""
 
-#: src/LeavingInformation.php:489 src/LeavingInformation.php:656
-#: src/RuleContracttypeHidden.php:426 src/RuleContracttypeReadonly.php:464
+#: src/RuleContracttypeReadonly.php:464 src/LeavingInformation.php:489
+#: src/LeavingInformation.php:656 src/RuleContracttypeHidden.php:426
 #: src/RuleContracttype.php:388 ⁨standard input⁩:235
 msgid "Mission lost"
 msgstr ""
 
-#: ⁨standard input⁩:85 ⁨standard input⁩:185
+#: ⁨standard input⁩:185 ⁨standard input⁩:85
 msgid "Mobile phone"
 msgstr ""
 
@@ -1872,9 +1870,9 @@ msgctxt "button"
 msgid "Modify user in AD"
 msgstr ""
 
-#: src/Resource_Change.php:580 src/Resource_Change.php:608 ⁨standard input⁩:36
-#: ⁨standard input⁩:35 ⁨standard input⁩:153 ⁨standard input⁩:64 ⁨standard input⁩:38
-#: ⁨standard input⁩:32 ⁨standard input⁩:44 ⁨standard input⁩:37 ⁨standard input⁩:61
+#: src/Resource_Change.php:580 src/Resource_Change.php:608 ⁨standard input⁩:44
+#: ⁨standard input⁩:36 ⁨standard input⁩:37 ⁨standard input⁩:35 ⁨standard input⁩:64
+#: ⁨standard input⁩:153 ⁨standard input⁩:32 ⁨standard input⁩:61 ⁨standard input⁩:38
 msgid "Name"
 msgstr ""
 
@@ -1896,8 +1894,8 @@ msgstr "New access profile of the resource"
 msgid "New resource"
 msgstr "New resource"
 
-#: src/Dashboard.php:70 src/Dashboard.php:149 src/Checklist.php:1342
-#: src/NotificationTargetResource.php:563
+#: src/NotificationTargetResource.php:563 src/Checklist.php:1342
+#: src/Dashboard.php:70 src/Dashboard.php:149
 msgid "New resource - checklist needs to verificated"
 msgstr "New resource - checklist needs to verificated"
 
@@ -1959,8 +1957,8 @@ msgstr "New sales manager for the resource"
 msgid "New type of contract"
 msgstr "New type of contract"
 
-#: ⁨standard input⁩:71 ⁨standard input⁩:89 ⁨standard input⁩:759 ⁨standard input⁩:104
-#: ⁨standard input⁩:130 ⁨standard input⁩:133 ⁨standard input⁩:142 ⁨standard input⁩:64
+#: ⁨standard input⁩:759 ⁨standard input⁩:64 ⁨standard input⁩:104 ⁨standard input⁩:89
+#: ⁨standard input⁩:142 ⁨standard input⁩:133 ⁨standard input⁩:71 ⁨standard input⁩:130
 msgctxt "button"
 msgid "Next"
 msgstr ""
@@ -2011,8 +2009,8 @@ msgstr "No imports configured"
 msgid "No query could be suggested for this difference."
 msgstr ""
 
-#: ⁨standard input⁩:33 ⁨standard input⁩:64 ⁨standard input⁩:359 ⁨standard input⁩:72
-#: ⁨standard input⁩:58 ⁨standard input⁩:31 ⁨standard input⁩:34
+#: ⁨standard input⁩:64 ⁨standard input⁩:359 ⁨standard input⁩:31 ⁨standard input⁩:58
+#: ⁨standard input⁩:33 ⁨standard input⁩:72 ⁨standard input⁩:34
 msgid "No results found"
 msgstr ""
 
@@ -2030,9 +2028,9 @@ msgstr[1] "Non contract periods"
 msgid "Non contract period declaration of a resource performed"
 msgstr "Non contract period declaration of a resource performed"
 
-#: src/Menu.php:245 src/ResourceResting.php:289
-#: src/NotificationTargetResource.php:1247
-#: src/NotificationTargetResource.php:1667 src/Profile.php:231
+#: src/Profile.php:231 src/NotificationTargetResource.php:1247
+#: src/NotificationTargetResource.php:1667 src/ResourceResting.php:289
+#: src/Menu.php:245
 msgid "Non contract period management"
 msgid_plural "Non contract periods management"
 msgstr[0] "Non contract period management"
@@ -2074,8 +2072,8 @@ msgstr "Notification sent"
 msgid "Number of titles and values of tooltip doesn't match"
 msgstr "Number of titles and values of tooltip doesn't match"
 
-#: src/Resource.php:1377 src/RuleContracttypeHidden.php:374
-#: src/RuleContracttypeReadonly.php:416 src/RuleContracttype.php:336
+#: src/Resource.php:1377 src/RuleContracttypeReadonly.php:416
+#: src/RuleContracttypeHidden.php:374 src/RuleContracttype.php:336
 #: ⁨standard input⁩:98
 msgid "Number of years experience"
 msgstr ""
@@ -2100,8 +2098,8 @@ msgstr ""
 msgid "Order resources by"
 msgstr ""
 
-#: src/Resource.php:480 src/Resource.php:5788 src/Resource.php:5802
-#: src/Notification.php:198 src/Config.php:92 src/Config.php:582
+#: src/Config.php:92 src/Config.php:582 src/Resource.php:480
+#: src/Resource.php:5788 src/Resource.php:5802 src/Notification.php:198
 msgid "Other"
 msgstr "Other"
 
@@ -2121,7 +2119,7 @@ msgstr "Others actions"
 msgid "Others declarations"
 msgstr "Others declarations"
 
-#: hook.php:626 src/Choice.php:197 src/Config.php:133 ⁨standard input⁩:90
+#: src/Config.php:133 src/Choice.php:197 hook.php:626 ⁨standard input⁩:90
 msgid "Others needs"
 msgstr "Others needs"
 
@@ -2129,8 +2127,8 @@ msgstr "Others needs"
 msgid "Password Creation"
 msgstr ""
 
-#: src/LeavingInformation.php:481 src/LeavingInformation.php:644
-#: src/RuleContracttypeHidden.php:422 src/RuleContracttypeReadonly.php:460
+#: src/RuleContracttypeReadonly.php:460 src/LeavingInformation.php:481
+#: src/LeavingInformation.php:644 src/RuleContracttypeHidden.php:422
 #: src/RuleContracttype.php:384 ⁨standard input⁩:223
 msgid "Pay gap"
 msgstr ""
@@ -2139,7 +2137,7 @@ msgstr ""
 msgid "Period"
 msgstr ""
 
-#: ⁨standard input⁩:78 ⁨standard input⁩:171 ⁨standard input⁩:73
+#: ⁨standard input⁩:171 ⁨standard input⁩:73 ⁨standard input⁩:78
 msgid "Phone"
 msgstr ""
 
@@ -2147,7 +2145,7 @@ msgstr ""
 msgid "Photo"
 msgstr "Photo"
 
-#: ⁨standard input⁩:371 ⁨standard input⁩:55
+#: ⁨standard input⁩:55 ⁨standard input⁩:371
 msgid "Photo format : JPG"
 msgstr "Photo format : JPG"
 
@@ -2195,14 +2193,14 @@ msgstr ""
 msgid "Prefix"
 msgstr ""
 
-#: ⁨standard input⁩:65 ⁨standard input⁩:83 ⁨standard input⁩:753 ⁨standard input⁩:98
-#: ⁨standard input⁩:124 ⁨standard input⁩:127 ⁨standard input⁩:136
+#: ⁨standard input⁩:753 ⁨standard input⁩:98 ⁨standard input⁩:83 ⁨standard input⁩:136
+#: ⁨standard input⁩:127 ⁨standard input⁩:65 ⁨standard input⁩:124
 msgctxt "button"
 msgid "Previous"
 msgstr ""
 
-#: src/Employment.php:221 src/Budget.php:163 src/Profession.php:53
-#: src/Cost.php:112 src/Cost.php:154 src/Rank.php:99 src/Rank.php:147
+#: src/Cost.php:112 src/Cost.php:154 src/Budget.php:163 src/Profession.php:53
+#: src/Rank.php:99 src/Rank.php:147 src/Employment.php:221
 #: report/resourceleavingwithactiveemployment/resourceleavingwithactiveemployment.php:107
 #: ⁨standard input⁩:46 ⁨standard input⁩:47
 msgid "Profession"
@@ -2236,15 +2234,15 @@ msgstr "Purge imported resources"
 msgid "Queries to run"
 msgstr ""
 
-#: src/Resource.php:1118 src/RuleContracttypeHidden.php:288
+#: src/Config.php:120 src/Config.php:148 src/Resource.php:1118
 #: src/RuleContracttypeReadonly.php:329 src/NotificationTargetResource.php:705
 #: src/NotificationTargetResource.php:836
 #: src/NotificationTargetResource.php:1007
 #: src/NotificationTargetResource.php:1651
-#: src/NotificationTargetResource.php:1682 src/Recap.php:155 src/Config.php:120
-#: src/Config.php:148 src/RuleContracttype.php:285
+#: src/NotificationTargetResource.php:1682 src/Recap.php:155
+#: src/RuleContracttypeHidden.php:288 src/RuleContracttype.php:285
 #: report/resourceemploymentdiff/resourceemploymentdiff.php:80
-#: ⁨standard input⁩:110 ⁨standard input⁩:237
+#: ⁨standard input⁩:237 ⁨standard input⁩:110
 msgid "Quota"
 msgstr "Quota"
 
@@ -2252,15 +2250,16 @@ msgstr "Quota"
 msgid "Random password (recommended)"
 msgstr ""
 
-#: src/Employment.php:213 src/Budget.php:154 src/Cost.php:118 src/Cost.php:162
-#: src/ResourceSpeciality.php:70 src/ResourceSpeciality.php:154 src/Rank.php:57
-#: ⁨standard input⁩:135 ⁨standard input⁩:57 ⁨standard input⁩:58
+#: src/Cost.php:118 src/Cost.php:162 src/Budget.php:154 src/Rank.php:57
+#: src/ResourceSpeciality.php:70 src/ResourceSpeciality.php:154
+#: src/Employment.php:213 ⁨standard input⁩:57 ⁨standard input⁩:58
+#: ⁨standard input⁩:135
 msgid "Rank"
 msgid_plural "Ranks"
 msgstr[0] "Rank"
 msgstr[1] "Ranks"
 
-#: src/Employment.php:257 src/Recap.php:251
+#: src/Recap.php:251 src/Employment.php:257
 #: report/resourceemploymentdiff/resourceemploymentdiff.php:111
 #: ⁨standard input⁩:72
 msgid "Ratio Employment / Budget"
@@ -2270,15 +2269,15 @@ msgstr "Ratio Employment / Budget"
 msgid "Read only Fields"
 msgstr ""
 
-#: src/Resource.php:1193 src/RuleContracttypeHidden.php:346
+#: src/Config.php:126 src/Resource.php:1193
 #: src/RuleContracttypeReadonly.php:388 src/NotificationTargetResource.php:1126
-#: src/NotificationTargetResource.php:1674 src/Config.php:126
-#: ⁨standard input⁩:341 ⁨standard input⁩:687
+#: src/NotificationTargetResource.php:1674 src/RuleContracttypeHidden.php:346
+#: ⁨standard input⁩:687 ⁨standard input⁩:341
 msgid "Reading the security charter"
 msgstr "Reading the security charter"
 
-#: src/Resource.php:1385 src/RuleContracttypeHidden.php:378
-#: src/RuleContracttypeReadonly.php:420 src/RuleContracttype.php:340
+#: src/Resource.php:1385 src/RuleContracttypeReadonly.php:420
+#: src/RuleContracttypeHidden.php:378 src/RuleContracttype.php:340
 #: ⁨standard input⁩:110
 msgid "Reconversion"
 msgstr ""
@@ -2423,8 +2422,8 @@ msgid_plural "Resignation Reasons"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/LeavingInformation.php:457 src/LeavingInformation.php:620
-#: src/RuleContracttypeHidden.php:398 src/RuleContracttypeReadonly.php:436
+#: src/RuleContracttypeReadonly.php:436 src/LeavingInformation.php:457
+#: src/LeavingInformation.php:620 src/RuleContracttypeHidden.php:398
 #: src/RuleContracttype.php:360 ⁨standard input⁩:134
 msgid "Resignation date"
 msgstr ""
@@ -2453,9 +2452,8 @@ msgstr "Resource creation"
 msgid "Resource files imports"
 msgstr "Resource files imports"
 
-#: hook.php:1528 src/Directory.php:223 src/Resource.php:475
-#: src/Resource.php:981 src/Resource.php:3342 src/Task.php:949
-#: src/Task.php:1340 src/RuleContracttypeHidden.php:268
+#: src/Config.php:111 src/Config.php:483 src/Directory.php:223
+#: src/Resource.php:475 src/Resource.php:981 src/Resource.php:3342
 #: src/RuleContracttypeReadonly.php:187 src/RuleContracttypeReadonly.php:228
 #: src/RuleContracttypeReadonly.php:258 src/RuleContracttypeReadonly.php:309
 #: src/NotificationTargetResource.php:107
@@ -2465,10 +2463,11 @@ msgstr "Resource files imports"
 #: src/NotificationTargetResource.php:845
 #: src/NotificationTargetResource.php:1010
 #: src/NotificationTargetResource.php:1656
-#: src/NotificationTargetResource.php:1687 src/ResourcePDF.php:101
-#: src/Config.php:111 src/Config.php:483 src/RuleContracttype.php:265
-#: ⁨standard input⁩:230 ⁨standard input⁩:235 ⁨standard input⁩:42 ⁨standard input⁩:343
-#: ⁨standard input⁩:353 ⁨standard input⁩:368 ⁨standard input⁩:52
+#: src/NotificationTargetResource.php:1687 src/Task.php:949 src/Task.php:1340
+#: src/RuleContracttypeHidden.php:268 src/ResourcePDF.php:101
+#: src/RuleContracttype.php:265 hook.php:1528 ⁨standard input⁩:343
+#: ⁨standard input⁩:353 ⁨standard input⁩:368 ⁨standard input⁩:42 ⁨standard input⁩:52
+#: ⁨standard input⁩:230 ⁨standard input⁩:235
 msgid "Resource manager"
 msgstr "Resource manager"
 
@@ -2529,28 +2528,27 @@ msgstr "Resources management"
 msgid "Resources not declaring leaving"
 msgstr "Resources not declaring leaving"
 
-#: src/Adconfig.php:299 src/LinkAd.php:700 src/Role.php:53
-#: src/RuleContracttypeHidden.php:312 src/RuleContracttypeReadonly.php:353
-#: src/Profile.php:215 src/RuleContracttype.php:305 ⁨standard input⁩:185
-#: ⁨standard input⁩:95
+#: src/Profile.php:215 src/Role.php:53 src/RuleContracttypeReadonly.php:353
+#: src/LinkAd.php:700 src/Adconfig.php:299 src/RuleContracttypeHidden.php:312
+#: src/RuleContracttype.php:305 ⁨standard input⁩:95 ⁨standard input⁩:185
 msgid "Role"
 msgid_plural "Roles"
 msgstr[0] ""
 msgstr[1] ""
 
-#: hook.php:1549 src/Resource.php:479 src/Resource.php:1170
-#: src/LeavingInformation.php:442 src/LeavingInformation.php:589
-#: src/RuleContracttypeHidden.php:272 src/RuleContracttypeReadonly.php:313
+#: src/Config.php:112 src/Config.php:482 src/Resource.php:479
+#: src/Resource.php:1170 src/RuleContracttypeReadonly.php:313
 #: src/NotificationTargetResource.php:108
 #: src/NotificationTargetResource.php:138
 #: src/NotificationTargetResource.php:466
 #: src/NotificationTargetResource.php:581
 #: src/NotificationTargetResource.php:765
 #: src/NotificationTargetResource.php:846
-#: src/NotificationTargetResource.php:1013 src/Config.php:112
-#: src/Config.php:482 src/RuleContracttype.php:269 ⁨standard input⁩:247
-#: ⁨standard input⁩:253 ⁨standard input⁩:77 ⁨standard input⁩:91 ⁨standard input⁩:388
-#: ⁨standard input⁩:398 ⁨standard input⁩:413
+#: src/NotificationTargetResource.php:1013 src/LeavingInformation.php:442
+#: src/LeavingInformation.php:589 src/RuleContracttypeHidden.php:272
+#: src/RuleContracttype.php:269 hook.php:1549 ⁨standard input⁩:388
+#: ⁨standard input⁩:398 ⁨standard input⁩:413 ⁨standard input⁩:77 ⁨standard input⁩:91
+#: ⁨standard input⁩:247 ⁨standard input⁩:253
 msgid "Sales manager"
 msgstr "Sales manager"
 
@@ -2562,8 +2560,8 @@ msgstr "Sales manager for the current resource"
 msgid "Sales managers selection : only these users with these profiles"
 msgstr ""
 
-#: ⁨standard input⁩:50 ⁨standard input⁩:32 ⁨standard input⁩:64 ⁨standard input⁩:35
-#: ⁨standard input⁩:38 ⁨standard input⁩:31 ⁨standard input⁩:48
+#: ⁨standard input⁩:48 ⁨standard input⁩:35 ⁨standard input⁩:31 ⁨standard input⁩:32
+#: ⁨standard input⁩:38 ⁨standard input⁩:50 ⁨standard input⁩:64
 msgctxt "button"
 msgid "Save"
 msgstr ""
@@ -2584,9 +2582,9 @@ msgstr "Search resources"
 msgid "Second Form"
 msgstr ""
 
-#: src/Resource.php:1346 src/RuleContracttypeHidden.php:308
-#: src/RuleContracttypeReadonly.php:349 src/Config.php:129 src/Config.php:145
-#: src/RuleContracttype.php:301 ⁨standard input⁩:71 ⁨standard input⁩:200
+#: src/Config.php:129 src/Config.php:145 src/Resource.php:1346
+#: src/RuleContracttypeReadonly.php:349 src/RuleContracttypeHidden.php:308
+#: src/RuleContracttype.php:301 ⁨standard input⁩:200 ⁨standard input⁩:71
 msgid "Second matricule"
 msgstr ""
 
@@ -2594,7 +2592,7 @@ msgstr ""
 msgid "Second part list of employer"
 msgstr ""
 
-#: ⁨standard input⁩:192 ⁨standard input⁩:574 ⁨standard input⁩:586
+#: ⁨standard input⁩:574 ⁨standard input⁩:586 ⁨standard input⁩:192
 msgid "Secondaries services"
 msgstr ""
 
@@ -2618,8 +2616,8 @@ msgstr ""
 msgid "Select the contract type"
 msgstr "Select the contract type"
 
-#: src/Directory.php:296 src/Resource.php:3969 ⁨standard input⁩:292
-#: ⁨standard input⁩:726
+#: src/Directory.php:296 src/Resource.php:3969 ⁨standard input⁩:726
+#: ⁨standard input⁩:292
 msgid "Send a notification"
 msgstr ""
 
@@ -2651,11 +2649,10 @@ msgstr "Send resource creation report notification"
 msgid "Send resource transfer notification"
 msgstr "Send resource transfer notification"
 
-#: src/Resource.php:1201 src/Resource.php:1293
-#: src/RuleContracttypeHidden.php:342 src/RuleContracttypeReadonly.php:384
-#: src/NotificationTargetResource.php:1121
-#: src/NotificationTargetResource.php:1673 src/Config.php:125
-#: ⁨standard input⁩:336 ⁨standard input⁩:673
+#: src/Config.php:125 src/Resource.php:1201 src/Resource.php:1293
+#: src/RuleContracttypeReadonly.php:384 src/NotificationTargetResource.php:1121
+#: src/NotificationTargetResource.php:1673 src/RuleContracttypeHidden.php:342
+#: ⁨standard input⁩:673 ⁨standard input⁩:336
 msgid "Sensitized to security"
 msgstr "Sensitized to security"
 
@@ -2669,10 +2666,10 @@ msgstr[1] ""
 msgid "Setup LDAP directory"
 msgstr ""
 
-#: src/EmploymentState.php:78 src/EmploymentState.php:140 src/Employer.php:84
-#: src/Employer.php:123 src/Profession.php:72 src/Profession.php:191
-#: src/Rank.php:93 src/Rank.php:141 src/ResourceSituation.php:73
-#: src/ResourceSituation.php:137 src/ResourceSituation.php:143
+#: src/ResourceSituation.php:73 src/ResourceSituation.php:137
+#: src/ResourceSituation.php:143 src/EmploymentState.php:78
+#: src/EmploymentState.php:140 src/Profession.php:72 src/Profession.php:191
+#: src/Employer.php:84 src/Employer.php:123 src/Rank.php:93 src/Rank.php:141
 msgid "Short name"
 msgstr "Short name"
 
@@ -2680,7 +2677,7 @@ msgstr "Short name"
 msgid "Show all"
 msgstr ""
 
-#: src/Choice.php:461 src/Config.php:131
+#: src/Config.php:131 src/Choice.php:461
 msgid "Softwares requirements"
 msgstr ""
 
@@ -2779,7 +2776,7 @@ msgstr[1] "Super habilitations management"
 msgid "Suppression of the habilitation: %s"
 msgstr "Suppression of the habilitation: %s"
 
-#: ⁨standard input⁩:48 ⁨standard input⁩:114
+#: ⁨standard input⁩:114 ⁨standard input⁩:48
 msgid "Surname"
 msgstr ""
 
@@ -2812,7 +2809,7 @@ msgstr "Task's responsible technician"
 msgid "Tasks in progress"
 msgstr "Tasks in progress"
 
-#: src/TaskPlanning.php:72 src/Menu.php:466
+#: src/Menu.php:466 src/TaskPlanning.php:72
 msgid "Tasks list"
 msgstr "Tasks list"
 
@@ -2935,7 +2932,7 @@ msgstr ""
 msgid "The plugin schema is good"
 msgstr ""
 
-#: src/Budget.php:103 src/Budget.php:124 src/Cost.php:71 src/Cost.php:92
+#: src/Cost.php:71 src/Cost.php:92 src/Budget.php:103 src/Budget.php:124
 msgid "The profession for the budget must be filled"
 msgstr "The profession for the budget must be filled"
 
@@ -3070,13 +3067,13 @@ msgstr "Transfer report of the human resource"
 msgid "Transfer resource notification"
 msgstr "Transfer resource notification"
 
-#: ⁨standard input⁩:39 ⁨standard input⁩:48 ⁨standard input⁩:36
+#: ⁨standard input⁩:48 ⁨standard input⁩:36 ⁨standard input⁩:39
 msgid "Type"
 msgid_plural "Types"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Budget.php:203 src/BudgetVolume.php:51 ⁨standard input⁩:67
+#: src/BudgetVolume.php:51 src/Budget.php:203 ⁨standard input⁩:67
 msgid "Type of budget volume"
 msgid_plural "Types of Budget volume"
 msgstr[0] "Type of budget volume"
@@ -3112,8 +3109,8 @@ msgstr "Unlimited number of selectable habilitations "
 msgid "Unsupported item type"
 msgstr ""
 
-#: ⁨standard input⁩:86 ⁨standard input⁩:62 ⁨standard input⁩:88 ⁨standard input⁩:132
-#: ⁨standard input⁩:59 ⁨standard input⁩:76 ⁨standard input⁩:44
+#: ⁨standard input⁩:88 ⁨standard input⁩:62 ⁨standard input⁩:132 ⁨standard input⁩:44
+#: ⁨standard input⁩:76 ⁨standard input⁩:86 ⁨standard input⁩:59
 msgctxt "button"
 msgid "Update"
 msgstr ""
@@ -3204,7 +3201,7 @@ msgstr ""
 msgid "User without resource"
 msgstr ""
 
-#: ⁨standard input⁩:44 ⁨standard input⁩:37
+#: ⁨standard input⁩:37 ⁨standard input⁩:44
 msgid "Validate"
 msgstr ""
 
@@ -3232,11 +3229,11 @@ msgstr "Verify GLPI resources"
 msgid "Verify file"
 msgstr "Verify file"
 
-#: front/resource.php:59 front/resource.php:69 ajax/resourcetree.php:52
+#: ajax/resourcetree.php:52 front/resource.php:59 front/resource.php:69
 msgid "View by contract type"
 msgstr "View by contract type"
 
-#: src/Menu.php:224 src/Menu.php:491 src/Config.php:473 src/Config.php:486
+#: src/Config.php:473 src/Config.php:486 src/Menu.php:224 src/Menu.php:491
 msgid "View my resources as a commercial"
 msgstr "View my resources as a commercial"
 
@@ -3248,15 +3245,15 @@ msgstr "Welcome to the wizard resource"
 msgid "Will be added to the resource comment area"
 msgstr "Will be added to the resource comment area"
 
-#: src/LeavingInformation.php:465 src/LeavingInformation.php:632
-#: src/RuleContracttypeHidden.php:402 src/RuleContracttypeReadonly.php:440
+#: src/RuleContracttypeReadonly.php:440 src/LeavingInformation.php:465
+#: src/LeavingInformation.php:632 src/RuleContracttypeHidden.php:402
 #: src/RuleContracttype.php:364 ⁨standard input⁩:146
 msgid "Wished leaving date"
 msgstr ""
 
 #: src/Resource.php:860 src/Resource.php:2459 src/Resource.php:5093
-#: src/Resource.php:5095 src/Contracttypeprofile.php:81
-#: src/ContractType.php:266 src/ContractType.php:286
+#: src/Resource.php:5095 src/ContractType.php:266 src/ContractType.php:286
+#: src/Contracttypeprofile.php:81
 msgid "Without contract"
 msgstr "Without contract"
 
@@ -3290,7 +3287,7 @@ msgstr ""
 msgid "You are not the manager of this resource departure"
 msgstr ""
 
-#: hook.php:3281 src/LinkAd.php:841
+#: src/LinkAd.php:841 hook.php:3281
 msgid "You have to do all checklist in action before"
 msgstr ""
 
@@ -3298,7 +3295,7 @@ msgstr ""
 msgid "You have to do all checklist out action before"
 msgstr ""
 
-#: hook.php:3263 hook.php:3311 src/LinkAd.php:839
+#: src/LinkAd.php:839 hook.php:3263 hook.php:3311
 msgid "You have to perform the action on the LDAP directory before"
 msgstr ""
 
@@ -3340,7 +3337,7 @@ msgstr ""
 msgid "second level"
 msgstr "second level"
 
-#: front/linkad.form.php:119 front/resource.form.php:624
+#: front/resource.form.php:624 front/linkad.form.php:119
 msgid "the user has been added to the LDAP directory"
 msgstr ""
 
@@ -3348,11 +3345,11 @@ msgstr ""
 msgid "the user has been disabled and moved to the LDAP directory"
 msgstr ""
 
-#: src/LinkAd.php:166 front/linkad.form.php:186 front/resource.form.php:643
+#: src/LinkAd.php:166 front/resource.form.php:643 front/linkad.form.php:186
 msgid "the user has been updated to the LDAP directory"
 msgstr ""
 
-#: front/linkad.form.php:122 front/resource.form.php:627
+#: front/resource.form.php:627 front/linkad.form.php:122
 msgid "the user has not been added to the LDAP directory"
 msgstr ""
 
@@ -3360,8 +3357,8 @@ msgstr ""
 msgid "the user has not been disabled and moved to the LDAP directory"
 msgstr ""
 
-#: src/LinkAd.php:148 src/LinkAd.php:172 front/linkad.form.php:189
-#: front/resource.form.php:646
+#: src/LinkAd.php:148 src/LinkAd.php:172 front/resource.form.php:646
+#: front/linkad.form.php:189
 msgid "the user has not been updated to the LDAP directory"
 msgstr ""
 
